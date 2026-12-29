@@ -8,6 +8,7 @@ This is a private integration used by Tent City Boosters Club (TCBC), a small no
 
 - [End-User License Agreement](eula.html)
 - [Privacy Policy](privacy.html)
+- [Connect or reconnect](connect.html)
 
 Questions can be raised on this repository's [issues page](https://github.com/frogomatic/tcbc-qbo-connector/issues).
 
